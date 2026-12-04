@@ -121,9 +121,21 @@
    "lifenl": -1490,
    "citybank": -90,
    "otherfin": -347
+  },
+  {
+   "from": "2026-11-23",
+   "to": "2026-11-27",
+   "proprietary": 1679,
+   "brokerage": -54,
+   "invtrust": -124,
+   "bizcorp": 2934,
+   "othercorp": 390,
+   "lifenl": -307,
+   "citybank": -656,
+   "otherfin": 135
   }
  ],
  "source": "JPX 投資部門別売買状況(週次) https://www.jpx.co.jp/markets/statistics-equities/investor-type/index.html",
  "note": "海外投資家・個人・信託銀行以外の区分。JPXの一覧にある直近の週(2026/9/14の週〜)から取り込み、それより前の週は未取得。scripts/fetch_investor_others.py が毎週更新。",
- "updated": "2026-11-27"
+ "updated": "2026-12-04"
 }
