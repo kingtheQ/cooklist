@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T23:14:04+09:00",
+ "fetched_at": "2026-12-17T06:40:56+09:00",
  "source": "Polymarket 公開API (gamma-api.polymarket.com/events・取引量の多い順500件から振り分け)",
  "grade": "A",
  "note": "確率は予測市場の値段で、事実の確率ではありません。キーワードでの機械的な振り分けです。",
@@ -13,30 +13,30 @@
      "slug": "fed-decision-in-january-20260729233815502",
      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
      "end": "2027-01-28T04:59:00Z",
-     "vol24": 1262623.58578,
+     "vol24": 883984.431694,
      "markets": [
       {
        "q": "Will there be no change in Fed interest rates after the January 2027 meeting?",
        "label": "No change",
        "yes": 0.205,
-       "d1": 0.02,
-       "vol24": 337430.449685,
+       "d1": 0.01,
+       "vol24": 256899.707271,
        "end": "2027-01-28T04:59:00Z"
       },
       {
        "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
        "label": "25 bps increase",
-       "yes": 0.775,
-       "d1": -0.02,
-       "vol24": 335228.869546,
+       "yes": 0.785,
+       "d1": null,
+       "vol24": 241338.588272,
        "end": "2027-01-28T04:59:00Z"
       },
       {
        "q": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
        "label": "25 bps decrease",
        "yes": 0.0045,
-       "d1": -0.001,
-       "vol24": 230557.093785,
+       "d1": null,
+       "vol24": 215755.20225,
        "end": "2027-01-28T04:59:00Z"
       }
      ]
@@ -46,64 +46,31 @@
      "slug": "bank-of-england-decision-in-december-2026",
      "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
      "end": "2026-12-17T23:59:00Z",
-     "vol24": 134143.086484,
+     "vol24": 128622.776628,
      "markets": [
       {
        "q": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
        "label": "25 bps increase",
        "yes": 0.78,
-       "d1": -0.04,
-       "vol24": 56803.237947,
+       "d1": -0.055,
+       "vol24": 57958.202258,
        "end": "2026-12-17T23:59:00Z"
       },
       {
        "q": "No change in Bank of England’s interest rates after December 2026 meeting?",
        "label": "No change",
-       "yes": 0.2095,
-       "d1": 0.031,
-       "vol24": 41877.977042,
+       "yes": 0.211,
+       "d1": 0.049,
+       "vol24": 44948.084304,
        "end": "2026-12-17T23:59:00Z"
       },
       {
        "q": "Bank of England increases interest rates by 50+ bps after December 2026 meeting?",
        "label": "50+ bps increase",
-       "yes": 0.002,
-       "d1": 0.003,
-       "vol24": 20329.351495,
+       "yes": 0.0005,
+       "d1": -0.003,
+       "vol24": 10943.970066,
        "end": "2026-12-17T23:59:00Z"
-      }
-     ]
-    },
-    {
-     "title": "ECB Interest Rates: December 2026",
-     "slug": "ecb-interest-rates-december-2026",
-     "url": "https://polymarket.com/event/ecb-interest-rates-december-2026",
-     "end": "2026-12-17T11:59:00Z",
-     "vol24": 58840.023027,
-     "markets": [
-      {
-       "q": "Will the ECB announce a 50+ bps increase at the December 2026 meeting?",
-       "label": "50+ bps increase",
-       "yes": 0.001,
-       "d1": 0.0005,
-       "vol24": 27872.4725,
-       "end": "2026-12-17T11:59:00Z"
-      },
-      {
-       "q": "Will the ECB announce no change at the December 2026 meeting?",
-       "label": "No change",
-       "yes": 0.0025,
-       "d1": 0.001,
-       "vol24": 15309.390693,
-       "end": "2026-12-17T11:59:00Z"
-      },
-      {
-       "q": "Will the ECB announce a 25 bps increase at the December 2026 meeting?",
-       "label": "25 bps increase",
-       "yes": 0.9975,
-       "d1": -0.001,
-       "vol24": 8142.369834,
-       "end": "2026-12-17T11:59:00Z"
       }
      ]
     },
@@ -112,14 +79,22 @@
      "slug": "how-many-fed-rate-cuts-in-2027",
      "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
      "end": "2028-01-01T04:59:00Z",
-     "vol24": 41640.403674,
+     "vol24": 38522.007915,
      "markets": [
       {
        "q": "Will no Fed rate cuts happen in 2027?",
        "label": "0",
-       "yes": 0.625,
-       "d1": 0.025,
-       "vol24": 33247.882588,
+       "yes": 0.615,
+       "d1": null,
+       "vol24": 29338.858868,
+       "end": "2028-01-01T04:59:00Z"
+      },
+      {
+       "q": "Will 3 Fed rate cuts happen in 2027?",
+       "label": "3",
+       "yes": 0.065,
+       "d1": -0.025,
+       "vol24": 2758.587961,
        "end": "2028-01-01T04:59:00Z"
       },
       {
@@ -127,49 +102,41 @@
        "label": "1",
        "yes": 0.16,
        "d1": null,
-       "vol24": 2048.47,
-       "end": "2028-01-01T04:59:00Z"
-      },
-      {
-       "q": "Will 3 Fed rate cuts happen in 2027?",
-       "label": "3",
-       "yes": 0.08,
-       "d1": -0.01,
-       "vol24": 1045.47,
+       "vol24": 1510.97,
        "end": "2028-01-01T04:59:00Z"
       }
      ]
     },
     {
-     "title": "How many Fed rate hikes in 2027?",
-     "slug": "how-many-fed-rate-hikes-in-2027",
-     "url": "https://polymarket.com/event/how-many-fed-rate-hikes-in-2027",
-     "end": "2028-01-01T04:59:00Z",
-     "vol24": 22824.704938,
+     "title": "ECB Interest Rates: December 2026",
+     "slug": "ecb-interest-rates-december-2026",
+     "url": "https://polymarket.com/event/ecb-interest-rates-december-2026",
+     "end": "2026-12-17T11:59:00Z",
+     "vol24": 26822.559193,
      "markets": [
       {
-       "q": "Will 2 Fed rate hikes happen in 2027?",
-       "label": "2",
-       "yes": 0.395,
-       "d1": 0.02,
-       "vol24": 9085.670464,
-       "end": "2028-01-01T04:59:00Z"
-      },
-      {
-       "q": "Will no Fed rate hikes happen in 2027?",
-       "label": "0",
-       "yes": 0.075,
-       "d1": -0.01,
-       "vol24": 4249.07,
-       "end": "2028-01-01T04:59:00Z"
-      },
-      {
-       "q": "Will 3 Fed rate hikes happen in 2027?",
-       "label": "3",
-       "yes": 0.225,
+       "q": "Will the ECB announce a 25 bps decrease at the December 2026 meeting?",
+       "label": "25 bps decrease",
+       "yes": 0.0005,
        "d1": null,
-       "vol24": 3894.704087,
-       "end": "2028-01-01T04:59:00Z"
+       "vol24": 10300.0,
+       "end": "2026-12-17T11:59:00Z"
+      },
+      {
+       "q": "Will the ECB announce no change at the December 2026 meeting?",
+       "label": "No change",
+       "yes": 0.0025,
+       "d1": null,
+       "vol24": 9713.499192,
+       "end": "2026-12-17T11:59:00Z"
+      },
+      {
+       "q": "Will the ECB announce a 25 bps increase at the December 2026 meeting?",
+       "label": "25 bps increase",
+       "yes": 0.9975,
+       "d1": null,
+       "vol24": 4238.060001,
+       "end": "2026-12-17T11:59:00Z"
       }
      ]
     },
@@ -178,31 +145,64 @@
      "slug": "fed-decision-in-march-2027",
      "url": "https://polymarket.com/event/fed-decision-in-march-2027",
      "end": "2027-03-18T03:59:00Z",
-     "vol24": 20998.72065,
+     "vol24": 22154.157346,
      "markets": [
+      {
+       "q": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
+       "label": "25 bps decrease",
+       "yes": 0.038,
+       "d1": -0.003,
+       "vol24": 8551.881169,
+       "end": "2027-03-18T03:59:00Z"
+      },
       {
        "q": "Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?",
        "label": "50+ bps increase",
        "yes": 0.0075,
-       "d1": -0.001,
-       "vol24": 11439.466,
+       "d1": null,
+       "vol24": 6412.26,
        "end": "2027-03-18T03:59:00Z"
       },
       {
-       "q": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
-       "label": "25 bps decrease",
-       "yes": 0.0385,
-       "d1": -0.001,
-       "vol24": 4833.583271,
+       "q": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+       "label": "25 bps increase",
+       "yes": 0.565,
+       "d1": null,
+       "vol24": 2896.283779,
        "end": "2027-03-18T03:59:00Z"
+      }
+     ]
+    },
+    {
+     "title": "NVIDIA VP Kimberly Powell announced resignation or removal by...?",
+     "slug": "nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
+     "url": "https://polymarket.com/event/nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
+     "end": "2027-04-01T03:59:00Z",
+     "vol24": 21748.551652,
+     "markets": [
+      {
+       "q": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+       "label": "December 31, 2026",
+       "yes": 0.055,
+       "d1": null,
+       "vol24": 21748.551652,
+       "end": "2027-01-01T04:59:00Z"
       },
       {
-       "q": "Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?",
-       "label": "50+ bps decrease",
-       "yes": 0.0225,
-       "d1": 0.0035,
-       "vol24": 1949.951727,
-       "end": "2027-03-18T03:59:00Z"
+       "q": "Kimberly Powell announced resignation or removal by March 31, 2027?",
+       "label": "March 31, 2027",
+       "yes": 0.345,
+       "d1": -0.225,
+       "vol24": 0.0,
+       "end": "2027-04-01T03:59:00Z"
+      },
+      {
+       "q": "Kimberly Powell announced resignation or removal by January 31, 2027?",
+       "label": "January 31, 2027",
+       "yes": 0.22,
+       "d1": -0.335,
+       "vol24": 0.0,
+       "end": "2027-02-01T04:59:00Z"
       }
      ]
     }
@@ -217,30 +217,30 @@
      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 275135.751579,
+     "vol24": 234428.092029,
      "markets": [
-      {
-       "q": "Israel x Iran ceasefire continues through December 18?",
-       "label": "December 18",
-       "yes": 0.9785,
-       "d1": -0.0055,
-       "vol24": 53109.101558,
-       "end": "2026-12-19T04:59:00Z"
-      },
       {
        "q": "Israel x Iran ceasefire continues through December 31?",
        "label": "December 31",
-       "yes": 0.9,
-       "d1": -0.015,
-       "vol24": 46791.189337,
+       "yes": 0.935,
+       "d1": 0.03,
+       "vol24": 68050.241295,
        "end": "2027-01-01T04:59:00Z"
+      },
+      {
+       "q": "Israel x Iran ceasefire continues through December 18?",
+       "label": "December 18",
+       "yes": 0.984,
+       "d1": 0.0075,
+       "vol24": 41653.873545,
+       "end": "2026-12-19T04:59:00Z"
       },
       {
        "q": "Israel x Iran ceasefire continues through December 19?",
        "label": "December 19",
-       "yes": 0.9795,
-       "d1": 0.0045,
-       "vol24": 33034.142828,
+       "yes": 0.9805,
+       "d1": 0.0135,
+       "vol24": 28292.215597,
        "end": "2026-12-20T04:59:00Z"
       }
      ]
@@ -250,22 +250,22 @@
      "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
      "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 200733.281888,
+     "vol24": 221864.455386,
      "markets": [
       {
        "q": "Iran full airspace closure by December 15, 2026?",
        "label": "December 15, 2026",
-       "yes": 0.0015,
-       "d1": -0.0055,
-       "vol24": 170247.136819,
+       "yes": 0.0025,
+       "d1": -0.003,
+       "vol24": 194869.535654,
        "end": "2026-12-16T04:59:00Z"
       },
       {
        "q": "Iran full airspace closure by December 31?",
        "label": "December 31, 2026",
-       "yes": 0.0465,
-       "d1": -0.002,
-       "vol24": 30486.145069,
+       "yes": 0.045,
+       "d1": -0.0005,
+       "vol24": 26994.919732,
        "end": "2027-01-01T04:59:00Z"
       }
      ]
@@ -275,14 +275,14 @@
      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 119073.030476,
+     "vol24": 153267.810743,
      "markets": [
       {
        "q": "Will the Iranian regime fall before 2027?",
        "label": "",
-       "yes": 0.0065,
-       "d1": 0.001,
-       "vol24": 119073.030476,
+       "yes": 0.0055,
+       "d1": 0.0005,
+       "vol24": 153267.810743,
        "end": "2027-01-01T04:59:00Z"
       }
      ]
@@ -292,64 +292,64 @@
      "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
      "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
      "end": "2027-02-01T04:59:00Z",
-     "vol24": 107317.436405,
+     "vol24": 120182.897507,
      "markets": [
       {
        "q": "US x Iran effective ceasefire continues through December 15, 2026?",
        "label": "December 15, 2026",
-       "yes": 0.9735,
-       "d1": 0.0535,
-       "vol24": 47505.987892,
+       "yes": 0.97,
+       "d1": -0.001,
+       "vol24": 32213.310584,
        "end": "2026-12-16T04:59:00Z"
-      },
-      {
-       "q": "US x Iran effective ceasefire continues through December 22, 2026?",
-       "label": "December 22, 2026",
-       "yes": 0.74,
-       "d1": 0.075,
-       "vol24": 14105.648198,
-       "end": "2026-12-23T04:59:00Z"
       },
       {
        "q": "US x Iran effective ceasefire continues through December 18, 2026?",
        "label": "December 18, 2026",
-       "yes": 0.865,
+       "yes": 0.85,
        "d1": 0.05,
-       "vol24": 13822.280824,
+       "vol24": 24725.580923,
        "end": "2026-12-19T04:59:00Z"
+      },
+      {
+       "q": "US x Iran effective ceasefire continues through December 25, 2026?",
+       "label": "December 25, 2026",
+       "yes": 0.64,
+       "d1": 0.115,
+       "vol24": 19800.606472,
+       "end": "2026-12-26T04:59:00Z"
       }
      ]
     },
     {
-     "title": "US announces end of Iranian blockade by...?",
-     "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-     "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+     "title": "Crude Oil all time high by...?",
+     "slug": "crude-oil-all-time-high-by",
+     "url": "https://polymarket.com/event/crude-oil-all-time-high-by",
      "end": "2027-04-01T03:59:00Z",
-     "vol24": 78700.609941,
+     "vol24": 85353.86967,
      "markets": [
       {
-       "q": "US announces end of Iranian blockade by December 31, 2026?",
-       "label": "December 31",
-       "yes": 0.0395,
-       "d1": -0.007,
-       "vol24": 34033.982087,
-       "end": "2027-01-01T04:59:00Z"
-      },
-      {
-       "q": "US announces end of Iranian blockade by March 31, 2027?",
-       "label": "March 31",
-       "yes": 0.335,
-       "d1": -0.015,
-       "vol24": 7954.424685,
+       "q": "Will Crude Oil reach a new all-time high by March 31, 2027?",
+       "label": "March 31, 2027",
+       "yes": 0.045,
+       "d1": null,
+       "vol24": 81872.36665,
        "end": "2027-04-01T03:59:00Z"
       },
       {
-       "q": "US announces end of Iranian blockade by January 31, 2027?",
-       "label": "January 31",
-       "yes": 0.115,
-       "d1": -0.01,
-       "vol24": 6372.478431,
-       "end": "2027-02-01T04:59:00Z"
+       "q": "Will Crude Oil reach a new all-time high by December 31?",
+       "label": "December 31",
+       "yes": 0.0035,
+       "d1": null,
+       "vol24": 3121.291988,
+       "end": "2027-01-01T04:59:00Z"
+      },
+      {
+       "q": "Will Crude Oil reach a new all-time high by December 31, 2027?",
+       "label": "December 31, 2027",
+       "yes": 0.2,
+       "d1": null,
+       "vol24": 123.456791,
+       "end": "2028-01-01T04:59:00Z"
       }
      ]
     },
@@ -358,14 +358,14 @@
      "slug": "will-the-iranian-regime-fall-by-the-end-of-2027",
      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2027",
      "end": "2028-01-01T04:59:00Z",
-     "vol24": 69291.839846,
+     "vol24": 66352.129464,
      "markets": [
       {
        "q": "Will the Iranian regime fall before 2028?",
        "label": "",
        "yes": 0.205,
        "d1": 0.04,
-       "vol24": 69291.839846,
+       "vol24": 66352.129464,
        "end": "2028-01-01T04:59:00Z"
       }
      ]
@@ -381,30 +381,30 @@
      "slug": "fed-decision-in-january-20260729233815502",
      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
      "end": "2027-01-28T04:59:00Z",
-     "vol24": 1262623.58578,
+     "vol24": 883984.431694,
      "markets": [
       {
        "q": "Will there be no change in Fed interest rates after the January 2027 meeting?",
        "label": "No change",
        "yes": 0.205,
-       "d1": 0.02,
-       "vol24": 337430.449685,
+       "d1": 0.01,
+       "vol24": 256899.707271,
        "end": "2027-01-28T04:59:00Z"
       },
       {
        "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
        "label": "25 bps increase",
-       "yes": 0.775,
-       "d1": -0.02,
-       "vol24": 335228.869546,
+       "yes": 0.785,
+       "d1": null,
+       "vol24": 241338.588272,
        "end": "2027-01-28T04:59:00Z"
       },
       {
        "q": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
        "label": "25 bps decrease",
        "yes": 0.0045,
-       "d1": -0.001,
-       "vol24": 230557.093785,
+       "d1": null,
+       "vol24": 215755.20225,
        "end": "2027-01-28T04:59:00Z"
       }
      ]
@@ -414,30 +414,30 @@
      "slug": "venezuela-leader-end-of-2026",
      "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 376074.920176,
+     "vol24": 550320.351143,
      "markets": [
       {
        "q": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
        "label": "Delcy Rodríguez",
-       "yes": 0.157,
-       "d1": 0.0255,
-       "vol24": 165605.357132,
+       "yes": 0.1545,
+       "d1": 0.0015,
+       "vol24": 261686.925907,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
        "label": "Nicolás Maduro",
-       "yes": 0.8385,
-       "d1": -0.017,
-       "vol24": 144028.219779,
+       "yes": 0.845,
+       "d1": 0.0035,
+       "vol24": 230867.666057,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "Will there be no head of state of Venezuela end of 2026?",
        "label": "No Head of State",
        "yes": 0.0045,
-       "d1": 0.0005,
-       "vol24": 64337.343265,
+       "d1": null,
+       "vol24": 57757.759179,
        "end": "2026-12-31T00:00:00Z"
       }
      ]
@@ -447,40 +447,23 @@
      "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
      "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 200733.281888,
+     "vol24": 221864.455386,
      "markets": [
       {
        "q": "Iran full airspace closure by December 15, 2026?",
        "label": "December 15, 2026",
-       "yes": 0.0015,
-       "d1": -0.0055,
-       "vol24": 170247.136819,
+       "yes": 0.0025,
+       "d1": -0.003,
+       "vol24": 194869.535654,
        "end": "2026-12-16T04:59:00Z"
       },
       {
        "q": "Iran full airspace closure by December 31?",
        "label": "December 31, 2026",
-       "yes": 0.0465,
-       "d1": -0.002,
-       "vol24": 30486.145069,
+       "yes": 0.045,
+       "d1": -0.0005,
+       "vol24": 26994.919732,
        "end": "2027-01-01T04:59:00Z"
-      }
-     ]
-    },
-    {
-     "title": "U.S. anti-cartel operation on foreign soil by...?",
-     "slug": "uptspt-anti-cartel-operation-on-foreign-soil-byptptpt-20261202",
-     "url": "https://polymarket.com/event/uptspt-anti-cartel-operation-on-foreign-soil-byptptpt-20261202",
-     "end": "2027-02-01T04:59:00Z",
-     "vol24": 120685.560508,
-     "markets": [
-      {
-       "q": "U.S. anti-cartel operation outside of the U.S. by December 15, 2026?",
-       "label": "December 15, 2026",
-       "yes": 0.9975,
-       "d1": 0.3375,
-       "vol24": 110460.705543,
-       "end": "2026-12-16T04:59:00Z"
       }
      ]
     },
@@ -489,14 +472,14 @@
      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 119073.030476,
+     "vol24": 153267.810743,
      "markets": [
       {
        "q": "Will the Iranian regime fall before 2027?",
        "label": "",
-       "yes": 0.0065,
-       "d1": 0.001,
-       "vol24": 119073.030476,
+       "yes": 0.0055,
+       "d1": 0.0005,
+       "vol24": 153267.810743,
        "end": "2027-01-01T04:59:00Z"
       }
      ]
@@ -506,31 +489,48 @@
      "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
      "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
      "end": "2027-02-01T04:59:00Z",
-     "vol24": 107317.436405,
+     "vol24": 120182.897507,
      "markets": [
       {
        "q": "US x Iran effective ceasefire continues through December 15, 2026?",
        "label": "December 15, 2026",
-       "yes": 0.9735,
-       "d1": 0.0535,
-       "vol24": 47505.987892,
+       "yes": 0.97,
+       "d1": -0.001,
+       "vol24": 32213.310584,
        "end": "2026-12-16T04:59:00Z"
-      },
-      {
-       "q": "US x Iran effective ceasefire continues through December 22, 2026?",
-       "label": "December 22, 2026",
-       "yes": 0.74,
-       "d1": 0.075,
-       "vol24": 14105.648198,
-       "end": "2026-12-23T04:59:00Z"
       },
       {
        "q": "US x Iran effective ceasefire continues through December 18, 2026?",
        "label": "December 18, 2026",
-       "yes": 0.865,
+       "yes": 0.85,
        "d1": 0.05,
-       "vol24": 13822.280824,
+       "vol24": 24725.580923,
        "end": "2026-12-19T04:59:00Z"
+      },
+      {
+       "q": "US x Iran effective ceasefire continues through December 25, 2026?",
+       "label": "December 25, 2026",
+       "yes": 0.64,
+       "d1": 0.115,
+       "vol24": 19800.606472,
+       "end": "2026-12-26T04:59:00Z"
+      }
+     ]
+    },
+    {
+     "title": "Trump out as President before 2027?",
+     "slug": "trump-out-as-president-before-2027",
+     "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
+     "end": "2027-01-01T04:59:00Z",
+     "vol24": 102746.770853,
+     "markets": [
+      {
+       "q": "Trump out as President before 2027?",
+       "label": "",
+       "yes": 0.0055,
+       "d1": -0.001,
+       "vol24": 102746.770853,
+       "end": "2027-01-01T04:59:00Z"
       }
      ]
     }
@@ -545,14 +545,14 @@
      "slug": "section-232-rate-on-canadian-primary-aluminum",
      "url": "https://polymarket.com/event/section-232-rate-on-canadian-primary-aluminum",
      "end": "2027-12-31T05:01:00Z",
-     "vol24": 15486.025121,
+     "vol24": 13023.976077,
      "markets": [
       {
        "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
        "label": ">40-50%",
-       "yes": 0.49,
-       "d1": -0.07,
-       "vol24": 15442.453692,
+       "yes": 0.485,
+       "d1": -0.08,
+       "vol24": 12953.394648,
        "end": "2027-12-31T05:01:00Z"
       },
       {
@@ -564,11 +564,11 @@
        "end": "2027-12-31T05:01:00Z"
       },
       {
-       "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be 0% on December 31, 2027?",
-       "label": "0%",
-       "yes": 0.0855,
-       "d1": 0.0195,
-       "vol24": 0.0,
+       "q": "Will the US Section 232 tariff rate on Canadian primary aluminum be Other on December 31, 2027?",
+       "label": "Other",
+       "yes": 0.0205,
+       "d1": null,
+       "vol24": 27.01,
        "end": "2027-12-31T05:01:00Z"
       }
      ]
@@ -578,30 +578,30 @@
      "slug": "which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
      "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 10789.755716,
+     "vol24": 9851.179208,
      "markets": [
       {
        "q": "U.S. agrees to a new trade deal with \"India\" before 2027?",
        "label": "India",
-       "yes": 0.0175,
-       "d1": -0.004,
-       "vol24": 7913.608096,
+       "yes": 0.018,
+       "d1": 0.0055,
+       "vol24": 6887.648096,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "U.S. agrees to a new trade deal with \"Russia\" before 2027?",
        "label": "Russia",
-       "yes": 0.0295,
+       "yes": 0.03,
        "d1": -0.0105,
-       "vol24": 1304.55,
+       "vol24": 1379.191112,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "U.S. agrees to a new trade deal with \"Vietnam\" before 2027?",
        "label": "Vietnam",
-       "yes": 0.0185,
-       "d1": -0.0055,
-       "vol24": 1273.59,
+       "yes": 0.019,
+       "d1": -0.0065,
+       "vol24": 1315.59,
        "end": "2027-01-01T04:59:00Z"
       }
      ]
@@ -611,41 +611,7 @@
   {
    "key": "recession",
    "label": "景気後退・景気",
-   "events": [
-    {
-     "title": "China GDP growth (Y/Y) in Q4 2026?",
-     "slug": "china-gdp-growth-yy-in-q4-2026",
-     "url": "https://polymarket.com/event/china-gdp-growth-yy-in-q4-2026",
-     "end": "2027-02-01T04:59:00Z",
-     "vol24": 5597.658758,
-     "markets": [
-      {
-       "q": "Will China GDP growth in Q4 2026 be between 3.4% and 3.7%?",
-       "label": "3.4-3.7%",
-       "yes": 0.002,
-       "d1": 0.002,
-       "vol24": 3112.62,
-       "end": "2027-02-01T04:59:00Z"
-      },
-      {
-       "q": "Will China GDP growth in Q4 2026 be at least 5.5%?",
-       "label": "5.5%+",
-       "yes": 0.0015,
-       "d1": 0.0045,
-       "vol24": 2251.651112,
-       "end": "2027-02-01T04:59:00Z"
-      },
-      {
-       "q": "Will China GDP growth in Q4 2026 be between 4.6% and 4.9%?",
-       "label": "4.6-4.9%",
-       "yes": 0.34,
-       "d1": 0.01,
-       "vol24": 134.217646,
-       "end": "2027-02-01T04:59:00Z"
-      }
-     ]
-    }
-   ]
+   "events": []
   },
   {
    "key": "inflation",
@@ -656,30 +622,30 @@
      "slug": "fed-decisions-dec-mar",
      "url": "https://polymarket.com/event/fed-decisions-dec-mar",
      "end": "2027-03-17T23:59:00Z",
-     "vol24": 6408.274771,
+     "vol24": 14259.162381,
      "markets": [
       {
        "q": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
        "label": "Hike-Hike-Hike",
-       "yes": 0.355,
+       "yes": 0.34,
        "d1": -0.02,
-       "vol24": 3147.579135,
-       "end": "2027-03-17T23:59:00Z"
-      },
-      {
-       "q": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
-       "label": "Hike-Hike-Pause",
-       "yes": 0.375,
-       "d1": 0.02,
-       "vol24": 1142.663176,
+       "vol24": 6727.372065,
        "end": "2027-03-17T23:59:00Z"
       },
       {
        "q": "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
        "label": "Hike-Pause-Hike",
-       "yes": 0.16,
-       "d1": -0.015,
-       "vol24": 689.678065,
+       "yes": 0.195,
+       "d1": 0.03,
+       "vol24": 3710.199069,
+       "end": "2027-03-17T23:59:00Z"
+      },
+      {
+       "q": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
+       "label": "Hike-Hike-Pause",
+       "yes": 0.365,
+       "d1": -0.02,
+       "vol24": 1645.867873,
        "end": "2027-03-17T23:59:00Z"
       }
      ]
@@ -689,30 +655,30 @@
      "slug": "south-africa-annual-inflation-2026",
      "url": "https://polymarket.com/event/south-africa-annual-inflation-2026",
      "end": "2027-01-21T04:59:00Z",
-     "vol24": 5724.008664,
+     "vol24": 6191.727497,
      "markets": [
       {
        "q": "Will South African inflation be greater than 5.0% in 2026?",
        "label": ">5.0%",
-       "yes": 0.0835,
-       "d1": -0.072,
-       "vol24": 2321.694944,
+       "yes": 0.1495,
+       "d1": -0.048,
+       "vol24": 2345.201166,
        "end": "2027-01-21T04:59:00Z"
       },
       {
        "q": "Will South African inflation be between 4.7% and 5.0% in 2026?",
        "label": "4.7-5.0%",
-       "yes": 0.697,
-       "d1": 0.0275,
-       "vol24": 1834.068936,
+       "yes": 0.725,
+       "d1": 0.0655,
+       "vol24": 1579.599713,
        "end": "2027-01-21T04:59:00Z"
       },
       {
        "q": "Will South African inflation be between 4.4% and 4.7% in 2026?",
        "label": "4.4-4.7%",
-       "yes": 0.1495,
-       "d1": 0.049,
-       "vol24": 919.811784,
+       "yes": 0.1305,
+       "d1": 0.0535,
+       "vol24": 979.663618,
        "end": "2027-01-21T04:59:00Z"
       }
      ]
@@ -724,25 +690,58 @@
    "label": "株価指数・相場",
    "events": [
     {
+     "title": "What will S&P 500 (SPX) hit by end of December?",
+     "slug": "spx-hit-dec-2026",
+     "url": "https://polymarket.com/event/spx-hit-dec-2026",
+     "end": "2026-12-31T21:00:00Z",
+     "vol24": 32295.170694,
+     "markets": [
+      {
+       "q": "Will S&P 500 (SPX) hit $6,200 (LOW) in December?",
+       "label": "↓ $6,200",
+       "yes": 0.048,
+       "d1": -0.017,
+       "vol24": 17565.454541,
+       "end": "2026-12-31T21:00:00Z"
+      },
+      {
+       "q": "Will S&P 500 (SPX) hit $4,500 (LOW) in December?",
+       "label": "↓ $4,500",
+       "yes": 0.007,
+       "d1": null,
+       "vol24": 8193.56,
+       "end": "2026-12-31T21:00:00Z"
+      },
+      {
+       "q": "Will S&P 500 (SPX) hit $5,200 (LOW) in December?",
+       "label": "↓ $5,200",
+       "yes": 0.008,
+       "d1": -0.0005,
+       "vol24": 4905.145,
+       "end": "2026-12-31T21:00:00Z"
+      }
+     ]
+    },
+    {
      "title": "S&P 500 bear market by...?",
      "slug": "sp-500-bear-market-by",
      "url": "https://polymarket.com/event/sp-500-bear-market-by",
      "end": "2027-07-01T03:59:00Z",
-     "vol24": 16064.365875,
+     "vol24": 16713.695875,
      "markets": [
       {
        "q": "Will the S&P 500 close in a bear market by December 31, 2026?",
        "label": "December 31",
-       "yes": 0.017,
+       "yes": 0.0125,
        "d1": null,
-       "vol24": 16059.365875,
+       "vol24": 16708.695875,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "Will the S&P 500 close in a bear market by June 30, 2027?",
        "label": "June 30",
        "yes": 0.465,
-       "d1": -0.01,
+       "d1": null,
        "vol24": 5.0,
        "end": "2027-07-01T03:59:00Z"
       },
@@ -753,39 +752,6 @@
        "d1": null,
        "vol24": 0.0,
        "end": "2027-04-01T03:59:00Z"
-      }
-     ]
-    },
-    {
-     "title": "What will S&P 500 (SPX) hit by end of December?",
-     "slug": "spx-hit-dec-2026",
-     "url": "https://polymarket.com/event/spx-hit-dec-2026",
-     "end": "2026-12-31T21:00:00Z",
-     "vol24": 12645.049638,
-     "markets": [
-      {
-       "q": "Will S&P 500 (SPX) hit $4,500 (LOW) in December?",
-       "label": "↓ $4,500",
-       "yes": 0.009,
-       "d1": null,
-       "vol24": 8193.56,
-       "end": "2026-12-31T21:00:00Z"
-      },
-      {
-       "q": "Will S&P 500 (SPX) hit $6,200 (LOW) in December?",
-       "label": "↓ $6,200",
-       "yes": 0.0545,
-       "d1": -0.018,
-       "vol24": 2114.379638,
-       "end": "2026-12-31T21:00:00Z"
-      },
-      {
-       "q": "Will S&P 500 (SPX) hit $5,200 (LOW) in December?",
-       "label": "↓ $5,200",
-       "yes": 0.0105,
-       "d1": 0.002,
-       "vol24": 1939.39,
-       "end": "2026-12-31T21:00:00Z"
       }
      ]
     }
@@ -800,30 +766,30 @@
      "slug": "which-company-has-best-ai-model-end-of-2026",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 727945.92433,
+     "vol24": 515844.598878,
      "markets": [
       {
        "q": "Will OpenAI have the best AI model at the end of December 2026?",
        "label": "OpenAI",
-       "yes": 0.6575,
-       "d1": 0.633,
-       "vol24": 243986.164477,
+       "yes": 0.6235,
+       "d1": -0.079,
+       "vol24": 142896.509935,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "Will Google have the best AI model at the end of December 2026?",
        "label": "Google",
-       "yes": 0.125,
-       "d1": -0.77,
-       "vol24": 187386.749874,
+       "yes": 0.195,
+       "d1": 0.085,
+       "vol24": 140373.310084,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "Will xAI have the best AI model at the end of December 2026?",
        "label": "xAI",
-       "yes": 0.0025,
-       "d1": -0.001,
-       "vol24": 74480.629397,
+       "yes": 0.003,
+       "d1": -0.0005,
+       "vol24": 63962.355313,
        "end": "2027-01-01T04:59:00Z"
       }
      ]
@@ -833,47 +799,30 @@
      "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
      "url": "https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31",
      "end": "2027-01-01T04:59:00Z",
-     "vol24": 428691.223773,
+     "vol24": 445060.956702,
      "markets": [
       {
        "q": "Will 4 Jensen Huang affairs be reported by December 31?",
        "label": "4",
-       "yes": 0.295,
-       "d1": -0.65,
-       "vol24": 247367.895807,
+       "yes": 0.345,
+       "d1": -0.595,
+       "vol24": 254959.559137,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "Will 7 or more Jensen Huang affairs be reported by December 31?",
        "label": "7+",
-       "yes": 0.103,
-       "d1": 0.093,
-       "vol24": 112260.209935,
+       "yes": 0.1455,
+       "d1": 0.1355,
+       "vol24": 117006.558378,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "Will 5 Jensen Huang affairs be reported by December 31?",
        "label": "5",
-       "yes": 0.518,
-       "d1": 0.4785,
-       "vol24": 37665.55179,
-       "end": "2027-01-01T04:59:00Z"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic announces a Millennium Prize solution by...?",
-     "slug": "anthropic-announces-a-millennium-prize-solution-byptptpt",
-     "url": "https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt",
-     "end": "2028-01-01T04:59:00Z",
-     "vol24": 401566.477935,
-     "markets": [
-      {
-       "q": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-       "label": "December 31, 2026",
-       "yes": 0.9985,
-       "d1": 0.263,
-       "vol24": 393355.008046,
+       "yes": 0.3345,
+       "d1": 0.2925,
+       "vol24": 39770.602502,
        "end": "2027-01-01T04:59:00Z"
       }
      ]
@@ -883,64 +832,31 @@
      "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
      "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
      "end": "2028-01-01T04:59:00Z",
-     "vol24": 362665.082157,
+     "vol24": 366786.814847,
      "markets": [
       {
        "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
        "label": "December 31, 2026",
-       "yes": 0.0485,
-       "d1": 0.007,
-       "vol24": 262691.462533,
+       "yes": 0.0555,
+       "d1": 0.015,
+       "vol24": 275523.754889,
        "end": "2027-01-01T04:59:00Z"
       },
       {
        "q": "Jensen Huang announced resignation or removal again by March 31, 2027?",
        "label": "March 31, 2027",
        "yes": 0.315,
-       "d1": 0.07,
-       "vol24": 50163.861562,
+       "d1": 0.05,
+       "vol24": 40678.044854,
        "end": "2027-04-01T03:59:00Z"
       },
       {
        "q": "Jensen Huang announced resignation or removal again by December 31, 2027?",
        "label": "December 31, 2027",
-       "yes": 0.405,
-       "d1": 0.01,
-       "vol24": 33690.222884,
+       "yes": 0.415,
+       "d1": 0.02,
+       "vol24": 32684.880505,
        "end": "2028-01-01T04:59:00Z"
-      }
-     ]
-    },
-    {
-     "title": "H100 average rental price in January 2027?",
-     "slug": "h100-average-rental-price-in-january-2027",
-     "url": "https://polymarket.com/event/h100-average-rental-price-in-january-2027",
-     "end": "2027-02-01T04:59:00Z",
-     "vol24": 170623.047136,
-     "markets": [
-      {
-       "q": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-       "label": "Above $2.70",
-       "yes": 0.565,
-       "d1": -0.09,
-       "vol24": 82351.567119,
-       "end": "2027-02-01T04:59:00Z"
-      },
-      {
-       "q": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
-       "label": "Above $2.90",
-       "yes": 0.315,
-       "d1": -0.09,
-       "vol24": 20291.182048,
-       "end": "2027-02-01T04:59:00Z"
-      },
-      {
-       "q": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
-       "label": "Above $3.20",
-       "yes": 0.145,
-       "d1": -0.03,
-       "vol24": 11520.718568,
-       "end": "2027-02-01T04:59:00Z"
       }
      ]
     },
@@ -949,30 +865,96 @@
      "slug": "b300-average-rental-price-in-january-2027",
      "url": "https://polymarket.com/event/b300-average-rental-price-in-january-2027",
      "end": "2027-02-01T04:59:00Z",
-     "vol24": 148417.250975,
+     "vol24": 154875.465856,
      "markets": [
       {
        "q": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
        "label": "Above $10.50",
-       "yes": 0.485,
-       "d1": -0.05,
-       "vol24": 53174.65451,
-       "end": "2027-02-01T04:59:00Z"
-      },
-      {
-       "q": "Will the average Ornn B300 rental price in January 2027 be above $12.00?",
-       "label": "Above $12.00",
-       "yes": 0.155,
-       "d1": 0.01,
-       "vol24": 41682.81043,
+       "yes": 0.475,
+       "d1": -0.07,
+       "vol24": 54283.302084,
        "end": "2027-02-01T04:59:00Z"
       },
       {
        "q": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
        "label": "Above $10.00",
-       "yes": 0.595,
-       "d1": -0.09,
-       "vol24": 34507.767712,
+       "yes": 0.585,
+       "d1": -0.1,
+       "vol24": 41878.722147,
+       "end": "2027-02-01T04:59:00Z"
+      },
+      {
+       "q": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
+       "label": "Above $12.50",
+       "yes": 0.105,
+       "d1": -0.02,
+       "vol24": 33833.002302,
+       "end": "2027-02-01T04:59:00Z"
+      }
+     ]
+    },
+    {
+     "title": "H100 average rental price in January 2027?",
+     "slug": "h100-average-rental-price-in-january-2027",
+     "url": "https://polymarket.com/event/h100-average-rental-price-in-january-2027",
+     "end": "2027-02-01T04:59:00Z",
+     "vol24": 145358.491165,
+     "markets": [
+      {
+       "q": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+       "label": "Above $2.70",
+       "yes": 0.555,
+       "d1": -0.07,
+       "vol24": 57036.632524,
+       "end": "2027-02-01T04:59:00Z"
+      },
+      {
+       "q": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+       "label": "Above $2.90",
+       "yes": 0.315,
+       "d1": -0.08,
+       "vol24": 24406.787837,
+       "end": "2027-02-01T04:59:00Z"
+      },
+      {
+       "q": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+       "label": "Above $2.80",
+       "yes": 0.415,
+       "d1": -0.12,
+       "vol24": 11827.549637,
+       "end": "2027-02-01T04:59:00Z"
+      }
+     ]
+    },
+    {
+     "title": "H200 average rental price in January 2027?",
+     "slug": "h200-average-rental-price-in-january-2027",
+     "url": "https://polymarket.com/event/h200-average-rental-price-in-january-2027",
+     "end": "2027-02-01T04:59:00Z",
+     "vol24": 131492.858738,
+     "markets": [
+      {
+       "q": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+       "label": "Above $5.50",
+       "yes": 0.475,
+       "d1": -0.11,
+       "vol24": 38024.548476,
+       "end": "2027-02-01T04:59:00Z"
+      },
+      {
+       "q": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
+       "label": "Above $6.50",
+       "yes": 0.205,
+       "d1": null,
+       "vol24": 30891.625616,
+       "end": "2027-02-01T04:59:00Z"
+      },
+      {
+       "q": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+       "label": "Above $6.00",
+       "yes": 0.325,
+       "d1": -0.03,
+       "vol24": 25524.626821,
        "end": "2027-02-01T04:59:00Z"
       }
      ]
@@ -988,14 +970,14 @@
      "slug": "bank-of-japan-decision-in-december-20260918",
      "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
      "end": "2026-12-18T00:00:00Z",
-     "vol24": 93898.288556,
+     "vol24": 122621.830168,
      "markets": [
       {
        "q": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
        "label": "25 bps increase",
        "yes": 0.9965,
        "d1": null,
-       "vol24": 49172.76372,
+       "vol24": 45596.451331,
        "end": "2026-12-18T00:00:00Z"
       },
       {
@@ -1003,7 +985,7 @@
        "label": "50+ bps increase",
        "yes": 0.0015,
        "d1": -0.001,
-       "vol24": 35479.396663,
+       "vol24": 38372.697335,
        "end": "2026-12-18T00:00:00Z"
       },
       {
@@ -1011,8 +993,41 @@
        "label": "No change",
        "yes": 0.0025,
        "d1": null,
-       "vol24": 5246.128173,
+       "vol24": 34652.681502,
        "end": "2026-12-18T00:00:00Z"
+      }
+     ]
+    },
+    {
+     "title": "Bank of Japan Decision in January?",
+     "slug": "bank-of-japan-decision-in-january-2027",
+     "url": "https://polymarket.com/event/bank-of-japan-decision-in-january-2027",
+     "end": "2027-01-22T23:59:00Z",
+     "vol24": 6425.515806,
+     "markets": [
+      {
+       "q": "Will the Bank of Japan increase the uncollateralized overnight call rate by 50+ bps at the January meeting?",
+       "label": "50+ bps increase",
+       "yes": 0.0405,
+       "d1": 0.038,
+       "vol24": 2094.81,
+       "end": "2027-01-22T23:59:00Z"
+      },
+      {
+       "q": "Will the Bank of Japan make no change to the uncollateralized overnight call rate at the January meeting?",
+       "label": "No Change",
+       "yes": 0.895,
+       "d1": null,
+       "vol24": 2082.539566,
+       "end": "2027-01-22T23:59:00Z"
+      },
+      {
+       "q": "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?",
+       "label": "25 bps increase",
+       "yes": 0.0385,
+       "d1": -0.0365,
+       "vol24": 1939.60624,
+       "end": "2027-01-22T23:59:00Z"
       }
      ]
     }
