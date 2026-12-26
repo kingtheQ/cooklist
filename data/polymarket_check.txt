@@ -1,12 +1,12 @@
-fetched_at=2026-12-27T01:50:17+09:00
+fetched_at=2026-12-27T03:01:20+09:00
 events_fetched=500
-event_keys=active,archived,automaticallyActive,closed,commentCount,competitive,createdAt,creationDate,cyom,deploying,description,elapsed,enableNegRisk,enableOrderBook,endDate,ended,eventDate,eventMetadata,featured,gameId,icon,id,image,liquidity,liquidityClob,live,markets,negRisk,negRiskAugmented,new,openInterest,parentEventId,pendingDeployment,period,resolutionSource,restricted,score,series,seriesSlug,showAllOutcomes,showMarketImages,slug,sport,startDate,startTime,tags,teams,ticker,title,updatedAt,version,volume,volume1mo,volume1wk,volume1yr,volume24hr
+event_keys=active,archived,automaticallyActive,closed,commentCount,competitive,createdAt,creationDate,cyom,deploying,deployingTimestamp,description,elapsed,enableNegRisk,enableOrderBook,endDate,ended,eventDate,eventMetadata,eventWeek,featured,gameId,icon,id,image,liquidity,liquidityClob,live,markets,maxMarketCount,negRisk,negRiskAugmented,new,openInterest,pendingDeployment,period,resolutionSource,restricted,score,series,seriesSlug,showAllOutcomes,showMarketImages,slug,sport,startDate,startTime,tags,teams,ticker,title,updatedAt,usId,version,volume,volume1mo,volume1wk,volume1yr,volume24hr
 theme rates: 6 events
     - Fed Decision in January?
     - Which AI labs will be acquired or acquihired before 2028?
+    - How many Fed rate cuts in 2027?
     - Fed Decision in March?
     - Lisa Cook officially out as Fed Governor by...?
-    - How many Fed rate cuts in 2027?
     - Bank of England Decision in April?
 theme oil_iran: 6 events
     - Israel x Iran ceasefire continues through...?
@@ -17,8 +17,8 @@ theme oil_iran: 6 events
     - Pete Hegseth out as Secretary of Defense by...
 theme trump: 6 events
     - US-Iran effective ceasefire continues through...?
-    - Cuba leader Miguel Diaz-Canel in US custody by...?
     - Cuban regime falls by...?
+    - Cuba leader Miguel Diaz-Canel in US custody by...?
     - Fed Decision in January?
     - Russia x Ukraine Ceasefire by...?
     - Venezuela leader end of 2026?
@@ -27,15 +27,16 @@ theme tariff: 2 events
     - US x Cuba economic deal by...?
 theme recession: 1 events
     - US recession by end of 2026?
-theme inflation: 0 events
+theme inflation: 1 events
+    - South Korea Annual Inflation 2026
 theme stocks: 1 events
     - What will S&P 500 (SPX) hit by end of December?
 theme ai_chips: 6 events
     - Which company has best AI model end of 2026?
     - Which AI companies default before 2028?
     - H200 average rental price in January 2027?
-    - H100 average rental price in January 2027?
     - B300 average rental price in January 2027?
+    - H100 average rental price in January 2027?
     - H200 average rental price in December 2026?
 theme fx: 1 events
     - Bank of Japan Decision in March?
