@@ -19,7 +19,7 @@ concurrency: earnings-jp
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20  # 2027-01-01: 相手が返事をしない時に何時間も待たないための上限(本来は数分で終わる)
+    timeout-minutes: 30  # 2027-01-01: 相手が返事をしない時に何時間も待たないための上限(成功時の実績は4〜14分)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
