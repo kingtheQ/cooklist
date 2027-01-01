@@ -19,6 +19,7 @@ concurrency: earnings-us
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20  # 2027-01-01: 相手が返事をしない時に何時間も待たないための上限(本来は数分で終わる)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +28,14 @@ jobs:
       - run: pip install requests
       - run: python scripts/fetch_earnings_us.py
       - run: python scripts/kio_history.py
+      - name: summary (main以外の枝で試す時は、書き込まずに中身だけ見せる)
+        if: github.ref != 'refs/heads/main'
+        run: |
+          git status --short
+          git diff --stat
+          python3 -c "import json;d=json.load(open('data/earnings_us.json'));print({k:(v if k!='items' else len(v)) for k,v in d.items() if k not in ('files',)})"
       - name: commit if changed
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

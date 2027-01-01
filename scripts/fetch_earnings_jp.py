@@ -22,7 +22,11 @@ BASE = 'https://www.jpx.co.jp'
 PAGE = BASE + '/listing/event-schedules/financial-announcement/index.html'
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; king-the-quest-earnings/1.0)'}
 OUT = os.path.join('data', 'earnings_jp.json')
-MIN_ITEMS = 1000  # 実物は約3,250件。これより少なければ壊れたとみなして上書きしない。
+# 2027-01-01: 件数の下限を「合計1000件」から「ファイルごとに読めた割合」へ変更。
+# JPXの一覧は時期で大きさが変わる(実物: 3月決算の中間決算の時期は約3,200件、12月は10月分229件＋11月分445件=674件)。
+# 合計1000件の下限だと小さい時期に毎回止まっていた(2026-12-04〜12-31の失敗ログで確認)。
+MIN_ITEMS = 100          # 全体でこれより少なければ壊れたとみなす
+MIN_PARSE_RATIO = 0.9    # 1ファイルの「コードがある行」のうち、読めた行がこの割合未満なら壊れたとみなす(末尾の注記4行はコードが空なので数えない)
 
 
 def norm(c):
@@ -95,7 +99,7 @@ def parse_workbook(content):
         i = cols.get(key)
         return norm(row[i]) if i is not None and i < len(row) else ''
 
-    items, skipped, n_rows = [], [], 0
+    items, skipped, n_rows, n_bad = [], [], 0, 0
     for row in rows[header_idx + 1:]:
         if not any(norm(c) for c in row):
             continue
@@ -107,6 +111,8 @@ def parse_workbook(content):
         undecided = d is None and ('未定' in raw_date or 'Undecided' in raw_date)
         if not code or (d is None and not undecided):
             skipped.append([norm(c) for c in row][:8])  # 末尾の注記行など
+            if code:
+                n_bad += 1  # コードがあるのに日付が読めない行＝形式が変わった疑い
             continue
         fy = to_date(row[cols['fy_end']]) if 'fy_end' in cols else None
         item = {
@@ -122,7 +128,7 @@ def parse_workbook(content):
         if undecided:
             item['undecided'] = True
         items.append(item)
-    return items, as_of, skipped, n_rows
+    return items, as_of, skipped, n_rows, n_bad
 
 
 def main():
@@ -142,7 +148,7 @@ def main():
         url = href if href.startswith('http') else BASE + href
         resp = requests.get(url, headers=UA, timeout=120)
         resp.raise_for_status()
-        items, as_of, skipped, n_rows = parse_workbook(resp.content)
+        items, as_of, skipped, n_rows, n_bad = parse_workbook(resp.content)
         dups, dup_samples = 0, []
         for it in items:
             key = (it['code'], it['date'], it['kind'])
@@ -153,6 +159,9 @@ def main():
             merged[key] = it
         print('FILE', url, 'rows', len(items), 'skipped', len(skipped), 'as_of', as_of)
         files.append({'url': url, 'as_of': as_of.isoformat() if as_of else '', 'rows': len(items)})
+        # 翌営業日分の小さいファイル(実物5〜9行)もあるので、行数の下限は置かない
+        if len(items) < (len(items) + n_bad) * MIN_PARSE_RATIO:
+            raise SystemExit('読めない行が多すぎるため書き込みません: %s data_rows=%d parsed=%d bad=%d' % (url.split('/')[-1], n_rows, len(items), n_bad))
         n_und = sum(1 for it in items if it.get('undecided'))
         diag.append('FILE %s as_of=%s data_rows=%d parsed=%d (うち日付未定=%d) skipped=%d dups=%d' % (
             url.split('/')[-1], as_of, n_rows, len(items), n_und, len(skipped), dups))

@@ -30,18 +30,32 @@ SYMS = ['MU', 'NVDA', 'TSM', 'AVGO', 'AMAT', 'LRCX', 'KLAC', 'AMD', 'ASML', 'QCO
         'XOM', 'CVX', 'COP', 'SLB', 'CAT', 'DE', 'GM', 'F']
 
 
+# 2027-01-01: 2026-12-18以降、GitHubの実行環境から api.nasdaq.com と www.nasdaq.com が一度も返事をしなくなった
+# (枝 earnfix0101 の調査で、接続はできるが20秒待っても応答なし=ReadTimeout を実測)。旧版は1日ごとに30秒×4回待ち、
+# 平日64日分で毎回約2時間41分かけて失敗していた。そこで「最初の数日が全部だめなら、すぐやめる」「途中でだめになった日は
+# 前回のデータを残す」形にする。返事をしない相手に、ヘッダーの偽装や中継で回り込むことはしない。
+TIMEOUT = (10, 20)     # 接続10秒・応答20秒
+PROBE_DAYS = 3         # 最初にこの日数が続けて失敗したら、相手が止まっているとみなしてやめる
+MAX_STREAK = 5         # 途中で続けてこの日数失敗したら、残りは取らずに前回のデータを残す
+DEAD = False           # 相手が止まっているとみなしたら True(以後の問い合わせをしない)
+
+
 def get(url):
-    for k in range(4):
+    if DEAD:
+        return None
+    for k in range(2):
         try:
-            r = requests.get(url, headers=H, timeout=30)
+            r = requests.get(url, headers=H, timeout=TIMEOUT)
             if r.status_code == 200:
                 return r.json()
             if r.status_code in (429, 503):
-                time.sleep(4 * (k + 1))
+                time.sleep(5 * (k + 1))
                 continue
+            print('HTTP', r.status_code, url)
             return None
-        except (requests.RequestException, ValueError):
-            time.sleep(3 * (k + 1))
+        except (requests.RequestException, ValueError) as e:
+            print('失敗', type(e).__name__, url)
+            time.sleep(3)
     return None
 
 
@@ -68,27 +82,42 @@ def fetch_actual(sym, date_iso):
 
 
 def main():
+    global DEAD
     today = datetime.datetime.now(datetime.timezone.utc).date()
     old = load_old()
     old_by = {(x['symbol'], x['date']): x for x in ((old or {}).get('items') or [])}
-    items, n_days, n_fail = [], 0, 0
+    items, n_days, n_fail, streak, failed_days = [], 0, 0, 0, []
     for off in range(-BACK, AHEAD + 1):
         d = today + datetime.timedelta(days=off)
         if d.weekday() >= 5:
             continue
-        j = get('https://api.nasdaq.com/api/calendar/earnings?date=' + d.isoformat())
-        time.sleep(0.5)
+        j = None if DEAD else get('https://api.nasdaq.com/api/calendar/earnings?date=' + d.isoformat())
+        if not DEAD:
+            time.sleep(0.5)
         if j is None:
             n_fail += 1
+            streak += 1
+            failed_days.append(d.isoformat())
+            if n_days == 0 and streak >= PROBE_DAYS:
+                sys.exit('Nasdaqが返事をしないため中止します(最初の%d日が全部失敗)。前回のデータはそのまま残します。' % streak)
+            if streak >= MAX_STREAK and not DEAD:
+                DEAD = True
+                print('続けて%d日失敗したので、残りの日は取らずに前回のデータを残します' % streak)
             continue
+        streak = 0
         n_days += 1
         for row in ((j.get('data') or {}).get('rows')) or []:
             if row.get('symbol') in SYMS:
                 items.append({'symbol': row['symbol'], 'name': row.get('name', ''), 'date': d.isoformat(),
                               'time': row.get('time', ''), 'fq': row.get('fiscalQuarterEnding', ''),
                               'eps_fc': row.get('epsForecast', ''), 'last_year': row.get('lastYearRptDt', '')})
-    if n_days < 40 or n_fail > 15:
+    if n_days < 10:
         sys.exit('取得できた日が少なすぎるため書き込みません: days=%d fail=%d' % (n_days, n_fail))
+    # 取れなかった日は、前回のファイルのその日の行を残す(仮置き est は下で作り直すので残さない)
+    fd = set(failed_days)
+    for (sym, dt), o in old_by.items():
+        if dt in fd and not o.get('est'):
+            items.append(dict(o))
     # 2026-10-15: 同じ銘柄・同じ四半期が2つの日付に出ることがある(実例: META 10/21と11/04)。どちらが正しいかAPIから分からないので両方に印
     cnt = {}
     for it in items:
@@ -131,7 +160,7 @@ def main():
             it.update(a)
     doc = {'source': 'Nasdaq 決算カレンダーAPI', 'grade': 'B', 'note': '日付は米国の日付。確定/推定の区別はAPIにない。',
            'fetched_at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes'),
-           'days_ok': n_days, 'items': sorted(items, key=lambda x: (x['date'], x['symbol']))}
+           'days_ok': n_days, 'days_failed': failed_days, 'items': sorted(items, key=lambda x: (x['date'], x['symbol']))}
     old = None
     if os.path.exists(OUT):
         old = json.load(open(OUT, encoding='utf-8'))

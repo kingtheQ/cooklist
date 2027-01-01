@@ -43,3 +43,15 @@ jobs:
                       print('OK  ', hdr, u, 'status', r.status_code, 'sec %.1f' % (time.time() - t), 'server', r.headers.get('server'), 'len', len(r.content), '|', body)
                   except Exception as e:
                       print('FAIL', hdr, u, 'sec %.1f' % (time.time() - t), type(e).__name__, str(e)[:200])
+      - name: other official calendars (reachability only)
+        shell: python
+        run: |
+          import time, requests
+          for u in ['https://www.alphavantage.co/query?function=EARNINGS_CALENDAR&horizon=3month&apikey=demo',
+                    'https://finnhub.io/api/v1/calendar/earnings?from=2027-01-05&to=2027-01-09']:
+              t = time.time()
+              try:
+                  r = requests.get(u, timeout=(10, 20))
+                  print('OK  ', u.split('?')[0], 'status', r.status_code, 'sec %.1f' % (time.time() - t), 'len', len(r.content), '|', r.text[:300].replace('\n', ' / '))
+              except Exception as e:
+                  print('FAIL', u.split('?')[0], type(e).__name__)
